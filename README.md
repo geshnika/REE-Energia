@@ -142,7 +142,7 @@ Full load takes approximately 15 minutes and inserts ~330,000 rows.
 | `Precios` | 212,353 | 0 | 2014-01-01 | 2026-12-05 |
 | `Intercambios` | 46,063 | 0 | 2014-01-01 | 2026-12-05 |
 
-_Last updated: 2026-12-09 19:58 UTC_
+_Last updated: 2026-12-10 21:58 UTC_
 
 ---
 
