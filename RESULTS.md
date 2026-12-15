@@ -1,6 +1,6 @@
 # Results — Spanish Electrical System
 
-_Last updated: 2026-12-13 20:55 UTC_
+_Last updated: 2026-12-15 00:31 UTC_
 
 ---
 
@@ -25,9 +25,9 @@ _Last updated: 2026-12-13 20:55 UTC_
 
 Spain produces an average of **248 million** MWh per year and has demanded, since 2022, **92.3%** of that production.
 
-Renewable energy generation has grown steadily since 2014, rising from **42.8%** to **59.5%**.
+Renewable energy generation has grown steadily since 2014, rising from **42.8%** to **59.4%**.
 
-Today, renewables are the leading source of both generation and consumption in the country. As renewable output grows, so does its share of demand — not because consumption has increased, but because fossil and nuclear sources are being replaced. Renewables now account for **59.5%** of generation and **65.8%** of consumption, having replaced **Nuclear** with **Solar fotovoltaica** as the country's top energy source.
+Today, renewables are the leading source of both generation and consumption in the country. As renewable output grows, so does its share of demand — not because consumption has increased, but because fossil and nuclear sources are being replaced. Renewables now account for **59.4%** of generation and **65.7%** of consumption, having replaced **Nuclear** with **Solar fotovoltaica** as the country's top energy source.
 
 ---
 
@@ -35,7 +35,7 @@ Today, renewables are the leading source of both generation and consumption in t
 
 | Id | Year | RenewableGeneration (MWh) | TotalGeneration (MWh) | PctRenewable | TotalConsumption (MWh) | PctRenewableConsumption | PctConsumption | TopSource | TopSourceMWh | TopRenewable | TopRenewableMWh | TopExporter | TopImporter |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 13 | 2026 | 151,584,704.15 | 254,682,469.15 | 59.52% | 230,238,517.66 | 65.84% | 90.40% | Solar fotovoltaica | 59,551,248.72 | Solar fotovoltaica | 59,551,248.72 | Portugal | Francia |
+| 13 | 2026 | 152,561,335.20 | 256,978,892.75 | 59.37% | 232,297,830.56 | 65.67% | 90.40% | Solar fotovoltaica | 59,953,756.51 | Solar fotovoltaica | 59,953,756.51 | Portugal | Francia |
 | 12 | 2025 | 148,448,356.95 | 257,991,280.00 | 57.54% | 240,341,476.11 | 61.77% | 93.16% | Eólica | 57,411,466.43 | Eólica | 57,411,466.43 | Portugal | Francia |
 | 11 | 2024 | 146,597,192.04 | 248,642,883.04 | 58.96% | 233,628,202.42 | 62.75% | 93.96% | Eólica | 59,503,767.30 | Eólica | 59,503,767.30 | Portugal | Francia |
 | 10 | 2023 | 132,811,481.76 | 249,750,271.53 | 53.18% | 231,377,007.54 | 57.40% | 92.64% | Eólica | 61,343,631.03 | Eólica | 61,343,631.03 | Portugal | Francia |
@@ -61,7 +61,7 @@ In terms of pricing, the market is evaluated at both micro and macro levels (hou
 - An exceptional drought that severely reduced hydroelectric generation
 - Post-COVID demand recovering at full force
 
-Today, average prices stand at **49.8%** of that peak, though they still represent **269.9%** of what electricity cost in 2014 (excluding wage growth or inflation adjustments).
+Today, average prices stand at **49.7%** of that peak, though they still represent **269.2%** of what electricity cost in 2014 (excluding wage growth or inflation adjustments).
 
 However, while average prices have come down, maximum prices remain historically high — sitting at **78.7%** of their 2022 peak and **517.3%** above 2014 levels, suggesting that price volatility has not returned to pre-crisis norms.
 
@@ -71,9 +71,9 @@ However, while average prices have come down, maximum prices remain historically
 
 | Id | Year | PriceType | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 39 | 2026 | AVG | 85.06 | 36.59 | 60.99 | 58.54 | 67.63 | 81.90 | 115.86 | 127.89 | 151.40 | 173.11 | 176.23 | 224.10 | 113.28 |
+| 39 | 2026 | AVG | 85.06 | 36.59 | 60.99 | 58.54 | 67.63 | 81.90 | 115.86 | 127.89 | 151.40 | 173.11 | 176.23 | 220.57 | 112.98 |
 | 38 | 2026 | MAX | 317.60 | 357.53 | 398.58 | 301.20 | 345.54 | 891.42 | 393.19 | 391.03 | 431.34 | 418.08 | 427.62 | 404.89 | 423.17 |
-| 37 | 2026 | MIN | -0.50 | -4.00 | -10.00 | -7.51 | -3.00 | -2.10 | -2.00 | -2.10 | -12.63 | -13.14 | -17.30 | 145.00 | -17.30 |
+| 37 | 2026 | MIN | -0.50 | -4.00 | -10.00 | -7.51 | -3.00 | -2.10 | -2.00 | -2.10 | -12.63 | -13.14 | -17.30 | 142.68 | -17.30 |
 | 36 | 2025 | AVG | 109.04 | 120.26 | 67.14 | 43.14 | 36.14 | 84.84 | 83.41 | 81.41 | 75.71 | 89.88 | 74.02 | 91.85 | 79.74 |
 | 35 | 2025 | MAX | 423.15 | 372.35 | 364.82 | 319.10 | 285.73 | 355.65 | 312.62 | 315.71 | 354.29 | 356.95 | 299.56 | 298.47 | 338.20 |
 | 34 | 2025 | MIN | 0.00 | 3.52 | -5.21 | -6.01 | -15.00 | -6.01 | -1.01 | -5.00 | -0.99 | -2.64 | -0.45 | 0.50 | -15.00 |
@@ -116,7 +116,7 @@ However, while average prices have come down, maximum prices remain historically
 
 ## Pricing — Hourly Pattern
 
-On an hourly basis, during the current year there are clear price peaks in the **18:00–21:59** window. At their highest, peak prices reach **266.2%** of valley lows. Even at average levels, the gap remains significant — peak hours average **278.9%** above the cheapest valley window (**14:00–17:59**), reflecting a structural pattern in daily electricity demand.
+On an hourly basis, during the current year there are clear price peaks in the **18:00–21:59** window. At their highest, peak prices reach **266.2%** of valley lows. Even at average levels, the gap remains significant — peak hours average **273.1%** above the cheapest valley window (**14:00–17:59**), reflecting a structural pattern in daily electricity demand.
 
 ---
 
@@ -126,7 +126,7 @@ On an hourly basis, during the current year there are clear price peaks in the *
 |---|---|---|---|---|---|---|---|---|
 | 39 | 2026 | MIN | -0.42 | -2.10 | -17.30 | -15.46 | -2.10 | 0.01 |
 | 38 | 2026 | MAX | 310.23 | 348.55 | 302.97 | 334.85 | 891.42 | 325.84 |
-| 37 | 2026 | AVG | 122.83 | 115.80 | 59.53 | 54.94 | 153.23 | 147.34 |
+| 37 | 2026 | AVG | 123.74 | 117.01 | 60.94 | 56.55 | 154.43 | 148.24 |
 | 36 | 2025 | MIN | 0.00 | -1.54 | -15.00 | -15.00 | -5.80 | 5.00 |
 | 35 | 2025 | MAX | 236.50 | 423.15 | 268.61 | 272.86 | 372.35 | 243.09 |
 | 34 | 2025 | AVG | 81.87 | 86.92 | 54.76 | 47.10 | 115.29 | 105.53 |
@@ -169,7 +169,7 @@ On an hourly basis, during the current year there are clear price peaks in the *
 
 ## Cross-border Exchanges
 
-Spain is a **net energy exporter**, with a total net export balance of **39.1 million MWh** since 2014. Its main export destination is **Portugal**, receiving **122.8 million MWh**. France is the exception — Spain is a net importer from France, receiving **154.4 million MWh** more than it exports.
+Spain is a **net energy exporter**, with a total net export balance of **39.3 million MWh** since 2014. Its main export destination is **Portugal**, receiving **123.1 million MWh**. France is the exception — Spain is a net importer from France, receiving **154.5 million MWh** more than it exports.
 
 ---
 
@@ -177,11 +177,11 @@ Spain is a **net energy exporter**, with a total net export balance of **39.1 mi
 
 | Id | Country | Export (MWh) | Import (MWh) | Balance (MWh) |
 |---|---|---|---|---|
-| 0 | Total | -266,311,734.06 | 227,224,603.73 | -39,087,130.33 |
-| 1 | Portugal | -122,835,452.07 | 69,794,367.25 | -53,041,084.82 |
-| 2 | Marruecos | -42,105,290.03 | 3,007,986.80 | -39,097,303.23 |
-| 3 | Andorra | -3,167,379.72 | 0.00 | -3,167,379.72 |
-| 4 | Francia | -98,203,612.25 | 154,422,249.68 | 56,218,637.43 |
+| 0 | Total | -266,646,462.71 | 227,341,592.48 | -39,304,870.23 |
+| 1 | Portugal | -123,104,561.89 | 69,807,364.75 | -53,297,197.14 |
+| 2 | Marruecos | -42,141,880.03 | 3,007,986.80 | -39,133,893.23 |
+| 3 | Andorra | -3,170,683.12 | 0.00 | -3,170,683.12 |
+| 4 | Francia | -98,229,337.68 | 154,526,240.93 | 56,296,903.26 |
 
 
 ---
